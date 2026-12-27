@@ -1,32 +1,22 @@
 # Negative Futures Atlas
 
-Two people can disagree about how much authority to give an artificial intelligence system and still want the right to challenge its decisions. Would they recognize the moment an upgrade took that right away?
+## What is this?
 
-We’re building the Negative Futures Atlas to find out how far that kind of agreement goes. The Atlas will collect stories and documented incidents in which a series of decisions leads to a future people have good reason to fear. For each case, we’ll ask which decision someone would have changed, why, and what else that choice would have cost.
+The Negative Futures Atlas is a public collection we’re building from fiction and real incidents. We want to know whether people who disagree about the future they want can still agree on which steps to avoid.
 
-This question matters especially when systems help design and evaluate their own successors. Each new version might do a better job by every measure its designers use. Along the way, people could lose the means to discover a mistake or put it right. How would we catch that loss while we still had a choice?
-
-## The appeal that nobody can resolve
-
-Imagine a city uses software to assign repair requests to crews. If the software sends a request to the wrong crew, a dispatcher can check the original report and correct the assignment.
-
-The city wants to keep fewer personal details on file. One update deletes the original reports sooner. Dispatchers can still reconstruct a decision from a separate record. A later update retires that record because the new software makes fewer mistakes.
-
-Now a resident calls about a repair. The appeal form still works. The dispatcher can see where the request went, but nobody can establish what the resident originally reported.
-
-Where would you have intervened?
-
-One reader might keep the original reports longer. Another might point out that those reports include details about who lives alone. A third might ask why the city retired the separate record without first trying to resolve a disputed assignment.
-
-That last question suggests a test. Give a dispatcher a known error after each update and again after both. Can the dispatcher find the error and get the right crew to the resident before the deadline? Can the city still delete the personal details on time?
-
-This example is fictional. It illustrates what we want a case to give readers, including a way to show when a proposed safeguard would do more harm than good.
+Each entry will trace a technology through a series of decisions. Readers will be able to see where others would have intervened, why they disagree, and how to test their concerns.
 
 ## Why start with stories?
 
-Fiction gives us room to follow a choice across decades. Readers can agree that the ending is terrible and disagree about which earlier choices made it possible. Those differences give us questions to investigate.
+A story lets us see the consequences of a choice long after the people who made it are gone. We can turn back a few pages and ask a harder question. **What could anyone have noticed at the time?**
 
-A novel can suggest where to look. To learn whether the same thing happens in practice, we need incident reports, evidence from people affected by the technology, and examples where a similar change went well. A case can also start with a real incident that has no literary counterpart.
+Imagine a story about an artificial intelligence system that helps design its successors. Each version writes the tests for the next one. One day, a new version passes every test and repeats a dangerous mistake people thought they had fixed years ago.
+
+One reader blames the decision to let the system write tests. Another points to the day the team stopped keeping examples of past failures.
+
+The difference matters. If the second reader is right, we could keep the benefits of automated testing. We could ask an independent team to check each new version against past failures and see what the new tests miss.
+
+That’s the kind of question we want to take from fiction into the world. We’ll look for documented incidents, accounts from people affected, and examples where a similar change went well. A real incident can also start a case on its own.
 
 ## Why keep the collection public?
 
@@ -36,7 +26,7 @@ We’ll start with one question across cases. **After a system changes, who can 
 
 ## How to help with the first draft
 
-We haven’t accepted any cases yet. We’re testing the review process first. Where could the process below lose an important objection? What evidence would change your reading of the repair example?
+We haven’t accepted any cases yet. We’re testing the review process first. Where could the process below lose an important objection? What evidence would change your reading of the example about automated testing?
 
 [Open a process feedback issue](https://github.com/oasis-main/negative-futures-atlas/issues/new?template=process.md) or suggest an edit in a pull request.
 
