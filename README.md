@@ -4,11 +4,11 @@
 
 Ask ten people to design the ideal future and you’ll get ten incompatible blueprints. Ask them which futures they want to avoid — where people lose the ability to check mistakes, appeal decisions, or walk away from a broken system — and suddenly there is a lot of common ground.
 
-Now add one simple thought experiment:
+Let's start with one simple thought experiment:
 
-> If we ever build a super-intelligent agent capable of **(a)** solving almost any problem and **(b)** destroying human society by accident, then of course the logical first problem to give it is a fair, non-naive, non-paperclip solution to prevent **(b)**.
+> If we ever build a super-intelligent agent capable of **(a)** solving almost any problem and **(b)** destroying human society by accident, then of course the logical first problem to give it is coming up with a non-naive, non-coercive, ["non-paperclip"](https://en.wikipedia.org/wiki/Instrumental_convergence#) solution to prevent **(b)**.
 
-You can’t hand a system a vague slogan like *"don’t ruin society"* and hope for the best. A naive rule either gets gamed or causes harm of its own by blocking things people actually need. To make "don’t go there" usable — for humans, institutions, and future AI systems alike — we have to get specific about **which early decisions actually lead off the cliff**, and which ones only look scary on the surface.
+You can’t hand a system a vague slogan like *"don’t ruin society"* and hope for the best. A naive rule either gets gamed or causes harm of its own by blocking things people actually need. To make "don’t go there" usable — for humans, institutions, and future AI systems alike — we have to get specific about **which early decisions actually lead off the cliff**, which good ones looked scary on the surface, and which bad ones seemed deceptively harmless at the time.
 
 Fortunately, we aren’t starting from scratch. We already have a huge library of stories about technological progress going wrong — both **fictional** (a century of science fiction and speculative criticism) and **factual** (documented real-world incidents and near-misses).
 
